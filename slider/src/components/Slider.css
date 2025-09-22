@@ -1,0 +1,51 @@
+.slider {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  overflow: hidden;
+}
+
+.slider-track {
+  display: flex;
+  transition: transform ease 0.5s;
+}
+
+.slide {
+  min-width: 100%;
+  transition: transform ease 0.5s;
+  padding: 5px;
+}
+
+.slide img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.btn {
+  position: absolute;
+  top: 50%;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+.prev {
+  left: 10px;
+}
+
+.next {
+  right: 10px;
+}
+
+@media (min-width: 768px) {
+  .slide {
+    min-width: 33.3%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .slide {
+    min-width: 20%;
+  }
+}
